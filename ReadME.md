@@ -21,6 +21,7 @@ For remote check;
 For git config user & email add;
 	
 	git config --global user.email "abuazamegithub@gmail.com" 
+	
 	git config --global user.name "Abu Azam"
 
 For check config list 
@@ -56,7 +57,9 @@ For create a directory;
 	mkdir [directory name]
 	
 For create a file;
+	
 	vim [file name]
+	
 	touch [file name]
 	
 For check the file 
@@ -70,4 +73,14 @@ FOr change the file name
 For change private repo to public repo;
 
 	gh repo edit --visibility public --accept-visibility-change-consequences
+    
+	gh repo edit OWNER/REPO --visibility public --accept-visibility-change-consequences
+	
+For change public repo to private repo;
 
+	gh repo edit OWNER/REPO --visibility private --accept-visibility-change-consequences
+
+For check the repo status;
+
+	gh repo view OWNER/REPO --json visibility
+	
