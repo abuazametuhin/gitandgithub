@@ -13,5 +13,59 @@ For Change auth;
 For create repo from CLI 
     
     gh repo create [name] --private/public
+	
+For remote check;
+
+	git remote -v
+	
+For git config user & email add;
+	
+	git config --global user.email "abuazamegithub@gmail.com" 
+	git config --global user.name "Abu Azam"
+
+For check config list 
+	
+	git config --global --list
+
+For git remote add;
+	
+	git remote add origin https://github.com/abuazametuhin/gitandgithub
+
+For make branch;
+
+	git branch -M main
+	
+For add file;
+
+	git add ReadME
+	
+For add all file;
+
+	git add .
+	
+For commit file;
+
+	git commit -m "add"
+	
+For push the git;
+
+	git push -u origin main
+	
+For create a directory;
+
+	mkdir [directory name]
+	
+For create a file;
+	vim [file name]
+	touch [file name]
+	
+For check the file 
+
+	cat [file name]
+	
+FOr change the file name
+
+	mv [current file] [new file]
+	
 
 
