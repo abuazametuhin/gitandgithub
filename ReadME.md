@@ -67,5 +67,7 @@ FOr change the file name
 
 	mv [current file] [new file]
 	
+For change private repo to public repo;
 
+	gh repo edit --visibility public --accept-visibility-change-consequences
 
