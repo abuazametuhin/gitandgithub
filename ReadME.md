@@ -66,13 +66,17 @@ For check the file
 
 	cat [file name]
 	
-FOr change the file name
+For change the file name
 
 	mv [current file] [new file]
 	
 For change private repo to public repo;
 
+if the file is in local host
+
 	gh repo edit --visibility public --accept-visibility-change-consequences
+
+or; 
     
 	gh repo edit OWNER/REPO --visibility public --accept-visibility-change-consequences
 	
