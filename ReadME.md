@@ -59,6 +59,8 @@ For create a directory;
 For create a file;
 	
 	vim [file name]
+
+or;
 	
 	touch [file name]
 	
