@@ -89,4 +89,7 @@ For change public repo to private repo;
 For check the repo status;
 
 	gh repo view OWNER/REPO --json visibility
-	
+
+For img add; we have to keep them in same folder them 
+
+    ![image alt](folder name/image name)
